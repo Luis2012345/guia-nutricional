@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Nutricional Saludable – Recetas y beneficios para tu bienestar</title>
+    <!-- Google Font for clean typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and base styles */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fdfdfd;
+        }
+        a { text-decoration: none; color: inherit; }
+
+        /* Layout container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header styling */
+        header {
+            background-color: #00897B;
+            color: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        nav a {
+            margin-left: 1.5rem;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Hero section */
+        .hero {
+            background: #E0F2F1;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .hero img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 1rem;
+            margin-bottom: 2rem;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            color: #004D40;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #004D40;
+        }
+        .btn-primary {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: #00897B;
+            color: #fff;
+            border-radius: 0.4rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .btn-primary:hover {
+            background: #00695C;
+        }
+
+        /* Section headings */
+        section {
+            padding: 3rem 1rem;
+        }
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #00695C;
+            font-weight: 700;
+            text-align: center;
+        }
+        section p.description {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            text-align: center;
+        }
+
+        /* Pricing cards */
+        .pricing {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        .pricing .card {
+            flex: 1 1 280px;
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            padding: 2rem;
+            text-align: center;
+        }
+        .pricing .card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+            color: #004D40;
+        }
+        .pricing .card .price {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 1rem 0;
+            color: #00897B;
+        }
+        .pricing .card ul {
+            list-style: none;
+            margin: 1rem 0;
+            padding: 0;
+        }
+        .pricing .card ul li {
+            margin-bottom: 0.5rem;
+        }
+        .pricing .card .btn-secondary {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.6rem 1rem;
+            background: #00897B;
+            color: #fff;
+            border-radius: 0.4rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .pricing .card .btn-secondary:hover {
+            background: #00695C;
+        }
+
+        /* Recipes section */
+        .recipes {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .recipes .recipe-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .recipes .recipe-card h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+            color: #004D40;
+        }
+        .recipes .recipe-card p {
+            font-size: 0.9rem;
+        }
+
+        /* Forms */
+        .forms {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .forms .form-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .forms .form-card h4 {
+            margin-bottom: 1rem;
+            color: #004D40;
+            font-size: 1.2rem;
+        }
+        .forms .form-card label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        .forms .form-card input,
+        .forms .form-card textarea {
+            width: 100%;
+            padding: 0.6rem;
+            margin-bottom: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 0.3rem;
+        }
+        .forms .form-card button {
+            padding: 0.7rem 1.2rem;
+            background: #00897B;
+            color: #fff;
+            border: none;
+            border-radius: 0.4rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .forms .form-card button:hover {
+            background: #00695C;
+        }
+
+        /* Support and Contact */
+        .contact-section {
+            text-align: center;
+        }
+        .contact-section a.btn-whatsapp {
+            display: inline-block;
+            padding: 0.8rem 1.4rem;
+            background: #25D366;
+            color: #fff;
+            border-radius: 0.4rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        .contact-section a.btn-whatsapp:hover {
+            background: #1EBB57;
+        }
+        footer {
+            background: #00897B;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            nav a {
+                margin-left: 1rem;
+                font-size: 0.9rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header and navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">Guía Nutricional</div>
+            <nav>
+                <a href="#about">Sobre</a>
+                <a href="#pricing">Planes</a>
+                <a href="#recipes">Recetas</a>
+                <a href="#forms">Formularios</a>
+                <a href="#contact">Contacto</a>
+                <a href="#login">Iniciar sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <div class="container">
+            <img src="https://images.unsplash.com/photo-1640718153995-db4d3f0a6337?auto=format&fit=crop&w=1200&q=80" alt="Comidas saludables bien distribuidas en un plato, ideales para una dieta baja en sodio">
+            <h1>Recetas y beneficios para tu bienestar</h1>
+            <p>Plataforma digital especializada en orientación nutricional personalizada para personas con insuficiencia renal en Chiclayo. Recetas validadas por profesionales y hábitos saludables respaldados por la ciencia.</p>
+            <a href="#pricing" class="btn-primary">Explora nuestros planes</a>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+        <div class="container">
+            <h2>Sobre la Guía</h2>
+            <p class="description">La <strong>Guía Nutricional Saludable “Recetas y beneficios para tu bienestar”</strong> es un emprendimiento liderado por <strong>Alvarado Callao Luis Enrique</strong> que busca brindar orientación nutricional confiable y personalizada a personas con insuficiencia renal. A través de un cuestionario interactivo y planes validados por nutricionistas y nefrólogos, acompañamos a nuestros usuarios para que adopten hábitos alimentarios más saludables, complementando la atención médica y mejorando su calidad de vida.</p>
+            <p class="description">Nuestra misión es ser la plataforma líder en el Perú en educación nutricional para la enfermedad renal, con presencia nacional y alianzas con instituciones de salud que impulsen la prevención y el bienestar.</p>
+        </div>
+    </section>
+
+    <!-- Pricing / Plans section -->
+    <section id="pricing">
+        <div class="container">
+            <h2>Planes y Suscripciones</h2>
+            <p class="description">Elige el plan que mejor se adapte a tus necesidades. Aceptamos pagos con tarjeta de crédito y débito Visa, así como billeteras digitales peruanas Yape y Plin.</p>
+            <div class="pricing">
+                <!-- Free plan -->
+                <div class="card">
+                    <h3>Plan Básico</h3>
+                    <p class="price">Gratis</p>
+                    <ul>
+                        <li>Acceso a recetas básicas para dieta renal</li>
+                        <li>Guías simplificadas de nutrición</li>
+                        <li>Artículos educativos</li>
+                    </ul>
+                    <a href="#login" class="btn-secondary">Comienza ahora</a>
+                </div>
+                <!-- Medio plan -->
+                <div class="card">
+                    <h3>Plan Medio</h3>
+                    <p class="price">S/ 20</p>
+                    <ul>
+                        <li>30 recetas plus para insuficiencia renal</li>
+                        <li>Planes nutricionales personalizados con limitaciones</li>
+                        <li>Soporte de asesores virtuales</li>
+                    </ul>
+                    <a href="#login" class="btn-secondary">Suscríbete</a>
+                </div>
+                <!-- Pro plan -->
+                <div class="card">
+                    <h3>Plan Pro</h3>
+                    <p class="price">S/ 35</p>
+                    <ul>
+                        <li>Recetas personalizadas ilimitadas</li>
+                        <li>Monitoreo constante por profesionales</li>
+                        <li>Acceso a microcursos y asesorías en vivo</li>
+                    </ul>
+                    <a href="#login" class="btn-secondary">Únete al Pro</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes section -->
+    <section id="recipes">
+        <div class="container">
+            <h2>Recetas</h2>
+            <p class="description">Explora las recetas diseñadas para cada nivel de suscripción. Recuerda que las recetas basadas en tu historial médico y signos vitales estarán disponibles una vez que completes los formularios.</p>
+            <div class="recipes">
+                <div class="recipe-card">
+                    <h4>Recetas Básicas</h4>
+                    <p>Una selección de platos sencillos y nutritivos que respetan las restricciones típicas de la dieta renal. Ideal para empezar.</p>
+                </div>
+                <div class="recipe-card">
+                    <h4>Recetas Medio</h4>
+                    <p>Recetas más elaboradas con 30 opciones plus para aquellas personas con insuficiencia renal que buscan variedad sin descuidar su salud.</p>
+                </div>
+                <div class="recipe-card">
+                    <h4>Recetas Pro</h4>
+                    <p>Recetas completamente personalizadas que se adaptan a tus necesidades específicas. Incluyen seguimiento y recomendaciones continuas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forms section -->
+    <section id="forms">
+        <div class="container">
+            <h2>Formularios y Envío de Información</h2>
+            <p class="description">Para personalizar aún más tu plan nutricional, necesitamos conocer tu diagnóstico médico, tu consentimiento informado, tu peso ideal y algunos signos vitales. Completa los formularios a continuación:</p>
+            <div class="forms">
+                <!-- Diagnóstico form -->
+                <div class="form-card">
+                    <h4>Enviar diagnóstico médico</h4>
+                    <form>
+                        <label for="diagnostico">Sube tu diagnóstico (PDF/Imagen):</label>
+                        <input type="file" id="diagnostico" name="diagnostico" accept="application/pdf,image/*">
+                        <button type="submit">Enviar diagnóstico</button>
+                    </form>
+                </div>
+                <!-- Consentimiento form -->
+                <div class="form-card">
+                    <h4>Consentimiento informado</h4>
+                    <form>
+                        <label for="consent">Sube tu consentimiento firmado:</label>
+                        <input type="file" id="consent" name="consent" accept="application/pdf,image/*">
+                        <button type="submit">Enviar consentimiento</button>
+                    </form>
+                </div>
+                <!-- Signos vitales form -->
+                <div class="form-card">
+                    <h4>Peso y Signos Vitales</h4>
+                    <form>
+                        <label for="peso">Peso (kg):</label>
+                        <input type="number" id="peso" name="peso" min="0" step="0.1">
+                        <label for="presion">Presión arterial (mmHg):</label>
+                        <input type="text" id="presion" name="presion" placeholder="Ej: 120/80">
+                        <label for="frecuencia">Frecuencia cardíaca (lpm):</label>
+                        <input type="number" id="frecuencia" name="frecuencia" min="0" step="1">
+                        <button type="submit">Enviar datos</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login section -->
+    <section id="login">
+        <div class="container">
+            <h2>Iniciar Sesión</h2>
+            <p class="description">Accede a tu cuenta para gestionar tus suscripciones y acceder a contenido personalizado.</p>
+            <!-- Placeholder Google login button -->
+            <div style="display: flex; justify-content: center;">
+                <button style="display: flex; align-items: center; padding: 0.6rem 1rem; border: 1px solid #ccc; border-radius: 0.4rem; background: #fff; cursor: pointer;">
+                    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google logo" style="width: 20px; height: 20px; margin-right: 0.6rem;">
+                    <span>Inicia sesión con Google</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact and Support section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contacto y Soporte</h2>
+            <p class="description">¿Tienes dudas? Nuestro equipo está listo para ayudarte. Escríbenos por WhatsApp o agenda una videollamada.</p>
+            <a href="https://wa.me/51922002139" target="_blank" class="btn-whatsapp">WhatsApp: 922&nbsp;002&nbsp;139</a>
+            <p style="margin-top: 1.5rem;">También ofrecemos sesiones de asesoría por Zoom. <a href="#" style="color:#00897B; text-decoration: underline;">Agendar videollamada</a></p>
+            <p style="margin-top: 1rem;">Soporte al cliente: soporte@guiasaludable.pe</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guía Nutricional Saludable – Diseñado por Alvarado Callao Luis Enrique. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
